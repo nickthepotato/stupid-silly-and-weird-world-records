@@ -1,0 +1,77 @@
+@import url('https://googleapis.com');
+body {
+  background-color: white;
+  margin: 0; /* Removes default white border around the edges */
+  font-family: 'Roboto Mono', monospace;
+}
+
+/* NEW: Top navigation banner */
+.top-nav {
+  background-color: #0f172a; 
+  padding: 15px 20px;
+  display: flex;
+  justify-content: center;   /* Centers the links (change to 'flex-start' for left-aligned) */
+  gap: 30px;                
+}
+
+.top-nav a {
+  color: #ffffff;
+  text-decoration: none;     /* Removes the default link underline */
+  font-weight: bold;
+}
+
+.top-nav a:hover {
+  color: #38bdf8;            /* Lights up blue when you hover over a link */
+}
+
+h1 {
+  font-family: 'Roboto Mono', monospace;
+  margin: 0;
+}
+/* Title banner */
+.title-banner {
+  margin-top: 0;             
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.image-row {
+  display: flex;
+}
+
+.image-row img {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+}
+
+.media-container {
+  display: flex;
+  align-items: center; flex-start; /* Vertically centers the text with the image */
+  gap: 20px; /* Adds space between the image and text */
+}
+
+.media-container img {
+  width: 500px; 
+flex-shrink: 0; 
+ height: auto;
+}
+.text-content {
+  max-width: 200px; /* smaller number = more lines */
+}
+.media-container figure {
+  margin: 0;        /* removes the default spacing */
+  width: 400px;
+  flex-shrink: 0;
+}
+
+.media-container figure img {
+  width: 100%;
+}
+
+figcaption {
+  font-size: 0.8em;
+  text-align: center;
+}
