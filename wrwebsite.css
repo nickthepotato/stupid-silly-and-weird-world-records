@@ -75,3 +75,48 @@ figcaption {
   font-size: 0.8em;
   text-align: center;
 }
+.media-container2 {
+  display: flex;
+  align-items: center; flex-start; /* Vertically centers the text with the image */
+  gap: 20px; /* Adds space between the image and text */
+}
+
+.media-container2 img {
+  width: 500px; 
+flex-shrink: 0; 
+ height: auto;
+}
+.text-content2 {
+  max-width: 200px;
+}
+.media-container2 figure {
+  margin: 0;        /* removes the default spacing */
+  width: 400px;
+  flex-shrink: 0;
+}
+.media-container2 figure img {
+  width: 100%;
+}
+
+.media-container3 {
+  display: flex;
+  align-items: center; flex-start; /* Vertically centers the text with the image */
+  gap: 20px; /* Adds space between the image and text */
+}
+
+.media-container3 img {
+  width: 500px; 
+flex-shrink: 0; 
+ height: auto;
+}
+.text-content3 {
+  max-width: 250px;
+}
+.media-container3 figure {
+  margin: 0;        /* removes the default spacing */
+  width: 400px;
+  flex-shrink: 0;
+}
+.media-container3 figure img {
+  width: 100%;
+}
