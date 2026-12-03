@@ -49,7 +49,7 @@ h1 {
 
 .media-container {
   display: flex;
-  align-items: center; flex-start; /* Vertically centers the text with the image */
+  align-items: flex-start; /* Vertically centers the text with the image */
   gap: 20px; /* Adds space between the image and text */
 }
 
@@ -59,7 +59,7 @@ flex-shrink: 0;
  height: auto;
 }
 .text-content {
-  max-width: 200px; /* smaller number = more lines */
+  max-width: 250px; /* smaller number = more lines */
 }
 .media-container figure {
   margin: 0;        /* removes the default spacing */
